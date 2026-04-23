@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget id="com.eclipse7.launcher" version="1.0.0"
+    xmlns="http://www.w3.org/ns/widgets"
+    xmlns:cdv="http://cordova.apache.org/ns/1.0"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <name>Eclipse-7</name>
+    <description>Eclipse-7 Mobile Launcher</description>
+    <author email="dev@eclipse7.com" href="https://eclipse7.com">Eclipse-7 Team</author>
+
+    <icon src="www/favicon.png" />
+    <content src="tela.html" />
+
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-navigation href="*" />
+    <access origin="*" />
+
+    <!-- ANDROID -->
+    <platform name="android">
+
+        <!-- Permissões -->
+        <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
+        <uses-permission android:name="android.permission.GET_PACKAGE_SIZE" />
+        <uses-permission android:name="android.permission.INTERNET" />
+        <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+        <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+        <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+        <uses-permission android:name="android.permission.GET_ACCOUNTS" />
+
+        <!-- Config -->
+        <preference name="Fullscreen" value="true" />
+        <preference name="Orientation" value="landscape" />
+        <preference name="AndroidWindowSoftInputMode" value="adjustResize" />
+        <preference name="DisallowOverscroll" value="true" />
+        <preference name="BackgroundColor" value="#000000" />
+        <preference name="SplashScreenDelay" value="0" />
+        <preference name="AutoHideSplashScreen" value="true" />
+        <preference name="ShowSplashScreenSpinner" value="false" />
+        <preference name="AndroidInsecureFileModeEnabled" value="true" />
+
+        <!-- Plugins -->
+        <plugin name="cordova-plugin-applist" spec="*" />
+        <plugin name="cordova-plugin-startapp" spec="*" />
+        <plugin name="cordova-plugin-app-launcher" spec="0.4.0" />
+        <plugin name="cordova-plugin-android-permissions" spec="1.1.5" />
+        <plugin name="cordova-plugin-intent" spec="0.1.2" />
+
+    </platform>
+
+</widget>
